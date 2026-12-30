@@ -1,4 +1,1 @@
-streamlit>=1.36,<2.0
-pandas>=2.0
-numpy>=1.26
-requests>=2.31
+streamlit>=1.36,<2.0\npandas>=2.0\nnumpy>=1.26\nrequests>=2.31\n

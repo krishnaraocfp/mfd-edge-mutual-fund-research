@@ -1,19 +1,16 @@
 # MFD EDGE – Mutual Fund Research Portal
 
-A separate Streamlit application for internal mutual fund research.
-
-## Eligibility rules
-- Indian open-ended mutual fund schemes only.
-- Regular Plan – Growth only.
+## Eligibility
+- Indian open-ended schemes only; Regular Plan – Growth only.
 - Include equity, hybrid, gold, silver, REIT/InvIT, index funds, eligible FoFs and other eligible non-debt categories.
-- Exclude debt-category schemes, direct plans, IDCW options and closed-ended schemes.
-- Hybrid and FoF schemes remain eligible when they have debt exposure, provided the scheme's own category is eligible.
+- Exclude debt-category schemes, Direct plans, IDCW/dividend/bonus options and closed-ended/interval schemes.
+- Hybrid and FoF schemes remain eligible if their own category is eligible, even when they hold debt.
 
-## Run locally
+## Run
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Development status
-This is the application foundation. Live scheme master, data-source integrations, performance/risk calculations and research workflows are not yet connected. Do not use placeholder screens for investment decisions.
+## Milestone 1
+Live scheme code/name discovery through MFAPI, scheme search, best-effort AMC filter, and conservative candidate screening. Records remain REVIEW until category and open-ended status are verified against authoritative AMFI/AMC metadata. Name-only classification is not treated as approval.
